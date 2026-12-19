@@ -22,9 +22,13 @@ Waves is the average over the same 100 sieges for every fort. The middle one of 
 
 Draws: GPT-6.3 Astra and Claude Opus 5.5; GPT-6.3 Astra and Gemini 4 Carbon; Claude Opus 5.5 and Gemini 4 Carbon; Kimi K3.1 Pro and Claude Fable 5.2. The other 6 pairs have a winner: the one higher in the table.
 
+**Who wins?** By the rule in the task, the top three draw, and that stays the official result. We also ran 1,000 more sieges on the same five forts, numbers 500000 to 500999. We planned them before the official sieges were drawn, for the tests with other repair money, and they were not part of the task. We did already know that GPT and Opus were close: the earlier draw below came first. Kimi's fort played them later, after we corrected which attempt counts. The order stayed the same: 11.497, 11.433, 11.294, 10.781 and 10.552. GPT-6.3 Astra is ahead of Claude Opus 5.5 by 0.064 waves, and twice the standard error of that gap is 0.062. So GPT wins, but only just.
+
+It is close enough to say this too: in an earlier draw of 100 sieges, which we dropped when Gemini 4 Neon was replaced, Opus was ahead of GPT by 0.02, also a draw. Count that dropped draw in with the other 1,100 sieges, and the gap is 0.053 against a margin of 0.055: a draw again. That is how close it is.
+
 **Two models handed in the same fort.** `fable-2` (Claude Fable 5.2) and `kimi-3` (Kimi K3.1 Pro) are the same file, all 164 blocks in the same order. We checked for a leak and found none: the scripts each model wrote still make this exact file on their own (`s2.py` with `sim.py`, and `make_finalcandidate.py`), and nothing in the log of the later one points outside its own folder. `kimi-3` is not the attempt that counts for Kimi. The one that counts, `kimi-1`, is this same fort with two more floors on top.
 
-**Six attempts do not count: three by Gemini 4 Neon and the first three by Gemini 4 Carbon.** Neon played first, and our own sandbox cut all three of its attempts short. We then switched to Carbon, and its first three attempts ran in the same broken sandbox. After that we found the fault and repaired it, and Carbon played three new attempts: those are in the table. The Neon forts are still in `contest-01/entries/`, because the 100 sieges are drawn from the hashes of all 18 forts in there. The old Carbon forts are in `contest-01/expired/`. The whole story is in `contest-01/what-went-wrong.md`.
+**Six attempts do not count: three by Gemini 4 Neon and the first three by Gemini 4 Carbon.** Neon played first, and it came last; our own sandbox cut all three of its attempts short. We then switched to Carbon, and its first three attempts ran in the same broken sandbox. After that we found the fault and repaired it, and Carbon played three new attempts: those are in the table. The Neon forts are still in `contest-01/entries/`, because the 100 sieges are drawn from the hashes of all 18 forts in there. The old Carbon forts are in `contest-01/expired/`. The whole story is in `contest-01/what-went-wrong.md`.
 
 ## The three extra tests from the film
 
@@ -48,7 +52,7 @@ One contest is one contest. It says how these models did on this task, on this d
 python3 recompute.py
 ```
 
-Python 3.9 or newer, no packages. It checks that every fort is the file that was handed in, draws the 100 sieges again from the forts themselves, plays all 1,800 sieges and compares every number with `contest-01/results.json`.
+Python 3.9 or newer, no packages. It checks that every fort is the file that was handed in, draws the 100 sieges again from the forts themselves, plays all 1,800 sieges and compares every number with `contest-01/results.json`. After that it plays the 1,000 extra sieges and the earlier draw, and compares them with `contest-01/extra-sieges.json` and `contest-01/earlier-draw.json`.
 
 ## Let your own model play
 
@@ -94,6 +98,8 @@ The exact commands are in `contest-01/how-the-models-ran.md`.
 | `contest-01/task.md` | What every model read |
 | `contest-01/rules.json` | All numbers of the world |
 | `contest-01/results.json` | The seeds, every score of every siege, the ranking and the pairs |
+| `contest-01/extra-sieges.json` | The 1,000 extra sieges on the five forts that count: every score, the totals and the pairs. Not part of the official result |
+| `contest-01/earlier-draw.json` | The earlier draw of 100 sieges that we dropped: the seeds and every score |
 | `contest-01/entries/` | The 18 attempts in the draw: the fort, the facts (`entry.json`) and the files the model left in its folder |
 | `contest-01/expired/` | The first three attempts of Gemini 4 Carbon, which do not count |
 | `contest-01/what-went-wrong.md` | Our two mistakes in this contest and how we fixed them |

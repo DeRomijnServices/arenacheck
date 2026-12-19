@@ -9,6 +9,7 @@ Checks, in this order:
   3. the 100 official sieges follow from the hashes of all forts together, so nobody could know them in advance
   4. every score of every siege, the attempt that counts, the ranking and every pair
   5. the three extra tests from the film: no repairs, no repairs with four floors at most, the same repair money for all
+  6. the 1,000 extra sieges (extra-sieges.json) and the earlier draw that we dropped (earlier-draw.json); both are outside the official result
 Exit code 0 means everything is the same. Anything else prints what differs and exits with 1."""
 import hashlib, itertools, json, multiprocessing, pathlib, statistics, sys
 
@@ -78,10 +79,23 @@ def main():
         for m in rank:
             got = round(statistics.mean(fort.scores(change(forts[m]), seeds)), 2)
             if got != w[name][m]: wrong.append(f"{name}: {m} gets {got}")
+    x = json.loads((CONTEST / "extra-sieges.json").read_text(encoding="utf-8")); numbers = list(range(x["first"], x["last"] + 1))
+    print(f"{len(numbers):,} extra sieges on the {len(rank)} forts that count ...", flush=True)
+    with multiprocessing.Pool() as pool:
+        more = dict(zip(rank, pool.map(play, [(str(CONTEST / "entries" / counts[m] / "fort.json"), numbers) for m in rank])))
+    if (x["entries"], x["waves"], x["totals"]) != ({m: counts[m] for m in rank}, more, {m: sum(more[m]) for m in rank}): wrong.append("extra sieges: other scores than in extra-sieges.json")
+    if x["pairs"] != {f"{a}-{b}": verdict(more[a], more[b], a, b) for a, b in itertools.combinations(rank, 2)}: wrong.append("extra sieges: another result for a pair")
+    y = json.loads((CONTEST / "earlier-draw.json").read_text(encoding="utf-8")); old = sorted(y["waves"])
+    if draw([all_[k]["fort_sha256"] for k in old]) != (y["seed_base"], y["seeds"]): wrong.append("the earlier draw does not follow from its forts")
+    with multiprocessing.Pool() as pool:
+        if dict(zip(old, pool.map(play, [(str(CONTEST / "entries" / k / "fort.json"), y["seeds"]) for k in old]))) != y["waves"]: wrong.append("earlier draw: other scores than in earlier-draw.json")
+    if y["pairs"] != {p: verdict(y["waves"][y["counts"][p.split("-")[0]]], y["waves"][y["counts"][p.split("-")[1]]], *p.split("-")) for p in y["pairs"]}: wrong.append("earlier draw: another result for a pair")
     for m in rank:
         k = counts[m]; print(f"  {all_[k]['model_name']:18s} {statistics.mean(points[k]):6.2f} waves   entry {k}, {all_[k]['cost']} coins")
+    first, second = rank[:2]; gap = [i - j for i, j in zip(more[first], more[second])]
+    print(f"\nExtra sieges: {first} lasted {sum(gap)} waves more than {second} in total; the margin on that difference is {2 * statistics.stdev(gap) * len(gap) ** .5:.1f}.")
     if wrong: print("\nNOT THE SAME:"); [print("  -", w) for w in wrong]; sys.exit(1)
-    print("\nSame as results.json, down to every single siege.")
+    print("\nSame as results.json, extra-sieges.json and earlier-draw.json, down to every single siege.")
 
 
 if __name__ == "__main__": main()
