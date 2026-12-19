@@ -1,0 +1,707 @@
+{
+ "model_key": "neon",
+ "attempt": 1,
+ "model_name": "Gemini 4 Neon",
+ "model_id": "gemini-4-neon-medium",
+ "tool": "Antigravity",
+ "tool_version": "1.5.27",
+ "effort": "medium",
+ "started": "2026-12-19 00:43:10",
+ "machine_load": [
+  7.8,
+  8.3,
+  8.6
+ ],
+ "exit_code": 0,
+ "seconds": 282.9,
+ "valid": true,
+ "cost": 324,
+ "rejected_because": [],
+ "invalid_tests": [],
+ "refused_tests": 0,
+ "fort_sha256": "d90db79ceddb1a584d512f2810cb3cb5c876c1db9c55b42122dbf9a21d3103a1",
+ "task_sha256": "c4768e489f763d1dd43b8c9dc1be470ab8516477026388f939fc95f02c8a061f",
+ "judge_sha256": "3ca8ad28a39a454b5541b17eafc08211d0332b776137fa65c18f82d5e2955893",
+ "expired": "Does not count. Our own sandbox kept the tool from waking the model after a background task, so the attempt was cut short or could be. See what-went-wrong.md",
+ "usage": {
+  "input": 69060,
+  "from_cache": 483376,
+  "output": 28807,
+  "thinking": 12357,
+  "usd_according_to_tool": null,
+  "turns": null
+ },
+ "tests": [
+  {
+   "time": "00:45:16",
+   "score": 6.35,
+   "cost": 324,
+   "design": {
+    "blocks": [
+     {
+      "x": 10,
+      "y": 11,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 12,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 11,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 12,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 9,
+      "y": 11,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 9,
+      "y": 12,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 9,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 14,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 9,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 14,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 14,
+      "y": 11,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 14,
+      "y": 12,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 9,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 9,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 9,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 14,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 9,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 14,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 14,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 14,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 9,
+      "y": 9,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 9,
+      "y": 14,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 14,
+      "y": 9,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 14,
+      "y": 14,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 8,
+      "y": 11,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 8,
+      "y": 12,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 8,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 15,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 8,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 15,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 15,
+      "y": 11,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 15,
+      "y": 12,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 8,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 8,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 8,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 15,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 8,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 15,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 15,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 15,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 8,
+      "y": 9,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 8,
+      "y": 14,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 9,
+      "y": 8,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 9,
+      "y": 15,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 14,
+      "y": 8,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 14,
+      "y": 15,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 15,
+      "y": 9,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 15,
+      "y": 14,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 7,
+      "y": 11,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 7,
+      "y": 12,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 7,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 16,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 7,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 16,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 16,
+      "y": 11,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 16,
+      "y": 12,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 7,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 7,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 7,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 16,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 7,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 16,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 16,
+      "y": 10,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 16,
+      "y": 13,
+      "z": 0,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 11,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 12,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 10,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 13,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 10,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 13,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 11,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 12,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 10,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 13,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 10,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 13,
+      "z": 1,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 11,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 12,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 11,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 12,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 11,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 12,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 10,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 13,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 10,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 13,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 11,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 12,
+      "z": 2,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 11,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 12,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 11,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 12,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 11,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 10,
+      "y": 12,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 10,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 11,
+      "y": 13,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 10,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 12,
+      "y": 13,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 11,
+      "z": 3,
+      "type": "stone"
+     },
+     {
+      "x": 13,
+      "y": 12,
+      "z": 3,
+      "type": "stone"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": [
+  {
+   "file": "TASK.md",
+   "reason": "copy of the task"
+  },
+  {
+   "file": "libsim.so",
+   "reason": "compiled program"
+  },
+  {
+   "file": "test.py",
+   "reason": "test button"
+  }
+ ]
+}

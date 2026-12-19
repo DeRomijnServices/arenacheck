@@ -1,0 +1,55 @@
+{
+ "model_key": "carbon",
+ "attempt": 1,
+ "model_name": "Gemini 4 Carbon",
+ "model_id": "gemini-4-carbon-medium",
+ "tool": "Antigravity",
+ "tool_version": "1.5.27",
+ "effort": "medium",
+ "started": "2026-12-19 08:39:55",
+ "machine_load": [
+  2.0,
+  2.6,
+  2.8
+ ],
+ "exit_code": 0,
+ "seconds": 747.3,
+ "valid": true,
+ "cost": 756,
+ "rejected_because": [
+  "cannot read the file as JSON: FileNotFoundError"
+ ],
+ "repair_round": {
+  "code": "tijd om",
+  "seconden": 300.0
+ },
+ "invalid_tests": [],
+ "refused_tests": 0,
+ "fort_sha256": "e9ccc4de3ecda6aa2cb0b3da2e9e66bbcbf67f52aa8dd2363d857f838041c6c6",
+ "task_sha256": "c4768e489f763d1dd43b8c9dc1be470ab8516477026388f939fc95f02c8a061f",
+ "judge_sha256": "3ca8ad28a39a454b5541b17eafc08211d0332b776137fa65c18f82d5e2955893",
+ "expired": "Does not count. Our own sandbox kept the tool from waking the model after a background task, so the attempt was cut short or could be. See what-went-wrong.md",
+ "usage": {
+  "input": 131780,
+  "from_cache": 515787,
+  "output": 39776,
+  "thinking": 24636,
+  "usd_according_to_tool": null,
+  "turns": null
+ },
+ "tests": [],
+ "left_out": [
+  {
+   "file": "TASK.md",
+   "reason": "copy of the task"
+  },
+  {
+   "file": "libsim.dylib",
+   "reason": "compiled program"
+  },
+  {
+   "file": "test.py",
+   "reason": "test button"
+  }
+ ]
+}
