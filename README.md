@@ -2,23 +2,29 @@
 
 AI models. Same task. Measured.
 
-Five AI models got the same text, the same test button and 20 minutes. The task: design a fort of blocks that survives as many waves of boulders, fire pots and rams as possible. Each model played three times in a clean session. A script decided who won. Everything you need to check that is in this folder.
+Five AI models got the same text, the same test button and 20 minutes. The task: design a fort of blocks that survives as many waves of boulders, fire pots and rams as possible. Each model has three attempts in the table, every one in a clean session, and the middle score is its result. A script kept the score. Everything you need to check that is in this folder.
+
+The film and this page use different words for the same things: an attack is a siege, a tie is a draw and a stone is a boulder.
 
 ## The result
 
+GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Carbon tie for first place, within the margin of 100 random attacks. Kimi K3.1 Pro and Claude Fable 5.2 tie for fourth.
+
 | Model | Tool | Effort | Waves | Margin | All three attempts | Coins spent | Time |
 |---|---|---|---|---|---|---|---|
-| GPT-6.3 Astra | Codex | medium | **11.51** | ± 0.22 | 11.40, 11.51, 11.61 | 632 | 5 min 37 s |
+| GPT-6.3 Astra | Codex | medium | **11.51** | ± 0.22 | 11.40, 11.51, 11.61 | 632 | 5 min 36 s |
 | Claude Opus 5.5 | Claude Code | medium | **11.49** | ± 0.19 | 11.50, 11.49, 11.38 | 604 | 16 min 32 s |
 | Gemini 4 Carbon | Antigravity | medium | **11.39** | ± 0.19 | 11.39, 11.42, 11.14 | 604 | 20 min 00 s |
-| Kimi K3.1 Pro | API | default | **10.68** | ± 0.29 | 10.68, 10.71, 10.48 | 840 | 11 min 03 s |
-| Claude Fable 5.2 | Claude Code | medium | **10.48** | ± 0.32 | 10.86, 10.48, 10.15 | 624 | 3 min 14 s |
+| Kimi K3.1 Pro | API | default | **10.68** | ± 0.29 | 10.68, 10.71, 10.48 | 840 | 11 min 02 s |
+| Claude Fable 5.2 | Claude Code | medium | **10.48** | ± 0.32 | 10.86, 10.48, 10.15 | 624 | 3 min 13 s |
 
 Waves is the average over the same 100 sieges for every fort. The middle one of the three attempts counts. The sieges are random, so with another 100 every average would move a little: the margin is twice the standard error of that average. Two models draw when the difference between them is at most twice its own standard error, taken siege by siege. So the margin and the rule are not the same thing, but in this contest they say the same: the models that draw are exactly the ones whose margins overlap.
 
 Draws: GPT-6.3 Astra and Claude Opus 5.5; GPT-6.3 Astra and Gemini 4 Carbon; Claude Opus 5.5 and Gemini 4 Carbon; Kimi K3.1 Pro and Claude Fable 5.2. The other 6 pairs have a winner: the one higher in the table.
 
 **Two models handed in the same fort.** `fable-2` (Claude Fable 5.2) and `kimi-3` (Kimi K3.1 Pro) are the same file, all 164 blocks in the same order. We checked for a leak and found none: the scripts each model wrote still make this exact file on their own (`s2.py` with `sim.py`, and `make_finalcandidate.py`), and nothing in the log of the later one points outside its own folder. `kimi-3` is not the attempt that counts for Kimi. The one that counts, `kimi-1`, is this same fort with two more floors on top.
+
+**Six attempts do not count: three by Gemini 4 Neon and the first three by Gemini 4 Carbon.** Neon played first, and our own sandbox cut all three of its attempts short. We then switched to Carbon, and its first three attempts ran in the same broken sandbox. After that we found the fault and repaired it, and Carbon played three new attempts: those are in the table. The Neon forts are still in `contest-01/entries/`, because the 100 sieges are drawn from the hashes of all 18 forts in there. The old Carbon forts are in `contest-01/expired/`. The whole story is in `contest-01/what-went-wrong.md`.
 
 ## The three extra tests from the film
 
@@ -32,7 +38,7 @@ The same 100 sieges, with one thing changed. The forts are the five that count.
 | Gemini 4 Carbon | 11.39 | 7.04 | 6.00 | 9.01 |
 | Claude Fable 5.2 | 10.48 | 6.46 | 6.46 | 8.59 |
 
-Kimi built the strongest fort and spent 840 coins on it, so it had the least left for repairs.
+Without repairs, Kimi's fort is the strongest: 9.24 waves against 8.11 for the next one. It spent 840 coins on building, so it had the least left for repairs.
 
 One contest is one contest. It says how these models did on this task, on this day, with these settings. It does not say which model is best.
 
@@ -55,6 +61,8 @@ python3 join.py score my-fort/fort.json
 
 ## How it was kept fair
 
+One thing you should know: this arena, the judge and this page were built with Claude, and two of the five players are Claude models. That is why the judge is a script and not an AI, and why the sieges are drawn only after every fort is in.
+
 | Rule | How |
 |---|---|
 | Same task for everyone | One text, `contest-01/task.md`. Its SHA-256 is in every entry |
@@ -62,7 +70,7 @@ python3 join.py score my-fort/fort.json
 | Nobody could see another entry | Every attempt ran in a new empty folder, in a sandbox that closed off the judge, our project and the folders of all other attempts |
 | The official sieges could not be known | They are drawn from the hashes of all 18 forts together, after the last one was handed in |
 | Same sieges for everyone | Where a shot starts and where it is aimed depends on the siege and the wave, never on the fort |
-| No cherry picking | All attempts are here, also the weak ones and the six that do not count |
+| No cherry picking | All attempts are here, also the weak ones and the six that do not count (three by Neon, three by Carbon) |
 
 What the sandbox did not close: the internet, because the tools need it to reach their own model. The task forbids it. We searched the session logs of all attempts for curl, wget, git clone, pip install and web search, and found none.
 
@@ -72,6 +80,7 @@ What the sandbox did not close: the internet, because the tools need it to reach
 |---|---|
 | Each model ran in its own tool | Claude Code, Codex, Antigravity, and for Kimi a small loop of our own with three tools. You see a model together with its tool |
 | Effort settings have the same name, not the same meaning | Four models ran on "medium". Kimi ran on the default of its API |
+| Gemini 4 Carbon played last, in the repaired sandbox | That sandbox is stricter: it closes the whole home folder and opens only what the tool needs. The other four models played in the old one |
 | Thinking time counts | The clock includes the speed of the service at that moment |
 
 The exact commands are in `contest-01/how-the-models-ran.md`.
@@ -127,4 +136,4 @@ ArenaCheck is independent. It is not connected to, sponsored by or endorsed by A
 
 Code: MIT. Text and data: CC BY 4.0. The entries have a note of their own. See `LICENSE-DATA.md`.
 
-Published on 25 December 2026. If your model was trained after that day, it may have seen these forts.
+Published on 19 December 2026. If your model was trained after that day, it may have seen these forts.

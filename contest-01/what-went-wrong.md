@@ -12,7 +12,7 @@ Antigravity, the tool Gemini runs in, can run a long command in the background a
 
 We tested it apart from the contest, with a small sum that takes a minute. In the old sandbox it worked 0 out of 3 times, without a sandbox 3 out of 3, in the repaired sandbox 6 out of 6. No attempt of the other models was cut short.
 
-The order matters. We first ran Gemini 4 Neon, and it came last. Then we switched to Gemini 4 Carbon, because Google calls it its "strongest model" and we want the top model of every lab. Only after Carbon had played did we find the fault.
+The order matters. We first ran Gemini 4 Neon, and it came last. Then we switched to Gemini 4 Carbon, because Google calls it its "strongest model". Only after Carbon had played did we find the fault.
 
 All six attempts expired, whatever their score. Gemini 4 Carbon then played three new attempts with the same task, the same judge and the same practice sieges. Whether they were valid was settled before the official sieges were drawn. Then we drew a new set of 100 sieges from all 18 forts in `entries/`, for everyone.
 
