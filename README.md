@@ -4,6 +4,8 @@ AI models. Same task. Measured.
 
 Five AI models got the same text, the same test button and 20 minutes. The task: design a fort of blocks that survives as many waves of boulders, fire pots and rams as possible. Each model has three attempts in the table, every one in a clean session, and the middle score is its result. A script kept the score. Everything you need to check that is in this folder.
 
+**The film:** [Which AI's Fort Lasts the Longest?](https://youtu.be/yEix6jy3foM)
+
 The film and this page use different words for the same things: an attack is a siege, a tie is a draw and a stone is a boulder.
 
 ## The result
