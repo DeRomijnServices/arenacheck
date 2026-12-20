@@ -8,7 +8,7 @@ Checks, in this order:
   2. every fort.json is the file that was handed in (SHA-256)
   3. the 100 official sieges follow from the hashes of all forts together, so nobody could know them in advance
   4. every score of every siege, the attempt that counts, the ranking and every pair
-  5. the three extra tests from the film: no repairs, no repairs with four floors at most, the same repair money for all
+  5. the three tests with other rules (what_if in results.json, outside the contest and not in the film): no repairs, no repairs with four floors at most, the same repair money for all
   6. the 1,000 extra sieges (extra-sieges.json) and the earlier draw that we dropped (earlier-draw.json); both are outside the official result
 Exit code 0 means everything is the same. Anything else prints what differs and exits with 1."""
 import hashlib, itertools, json, multiprocessing, pathlib, statistics, sys

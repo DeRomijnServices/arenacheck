@@ -28,7 +28,5 @@ We had made that rule ourselves, after the first scores were known. The task is 
 |---|---|---|
 | Kimi in the contest | 10.48 | 10.68 |
 | Place | tied for fourth with Fable | the same |
-| Kimi without repairs | 6.46 | 9.24 |
-| Strongest fort without repairs | GPT | Kimi |
 
-The ranking of the contest did not change. The answer to the question who built the strongest fort did.
+No result between two models in the contest changed. Outside the contest, the mistake did matter. In the 1,000 extra sieges, Kimi was level with Fable in the first count and is now ahead. And the field `what_if` of `results.json` holds three tests with other rules. In two of them the numbers changed, and so did every result between Kimi and another model. An earlier version of this page used one of those tests to say who built the strongest fort. We took that out: the models did not design their forts for those rules.

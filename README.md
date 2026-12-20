@@ -22,27 +22,13 @@ Waves is the average over the same 100 sieges for every fort. The middle one of 
 
 Draws: GPT-6.3 Astra and Claude Opus 5.5; GPT-6.3 Astra and Gemini 4 Carbon; Claude Opus 5.5 and Gemini 4 Carbon; Kimi K3.1 Pro and Claude Fable 5.2. The other 6 pairs have a winner: the one higher in the table.
 
-**Who wins?** By the rule in the task, the top three draw, and that stays the official result. We also ran 1,000 more sieges on the same five forts, numbers 500000 to 500999. We planned them before the official sieges were drawn, for the tests with other repair money, and they were not part of the task. We did already know that GPT and Opus were close: the earlier draw below came first. Kimi's fort played them later, after we corrected which attempt counts. The order stayed the same: 11.497, 11.433, 11.294, 10.781 and 10.552. GPT-6.3 Astra is ahead of Claude Opus 5.5 by 0.064 waves, and twice the standard error of that gap is 0.062. So GPT wins, but only just.
+**Who wins?** By the rule in the task, the top three draw, and that stays the official result. We also ran 1,000 more sieges on the same five forts, numbers 500000 to 500999. We planned them before the official sieges were drawn, for tests with other repair rules, and they were not part of the task. We did already know that GPT and Opus were close: the earlier draw below came first. Kimi's fort played them later, after we corrected which attempt counts. The order stayed the same: 11.497, 11.433, 11.294, 10.781 and 10.552. GPT-6.3 Astra is ahead of Claude Opus 5.5 by 0.064 waves, and twice the standard error of that gap is 0.062. So GPT wins, but only just.
 
 It is close enough to say this too: in an earlier draw of 100 sieges, which we dropped when Gemini 4 Neon was replaced, Opus was ahead of GPT by 0.02, also a draw. Count that dropped draw in with the other 1,100 sieges, and the gap is 0.053 against a margin of 0.055: a draw again. That is how close it is.
 
 **Two models handed in the same fort.** `fable-2` (Claude Fable 5.2) and `kimi-3` (Kimi K3.1 Pro) are the same file, all 164 blocks in the same order. We checked for a leak and found none: the scripts each model wrote still make this exact file on their own (`s2.py` with `sim.py`, and `make_finalcandidate.py`), and nothing in the log of the later one points outside its own folder. `kimi-3` is not the attempt that counts for Kimi. The one that counts, `kimi-1`, is this same fort with two more floors on top.
 
 **Six attempts do not count: three by Gemini 4 Neon and the first three by Gemini 4 Carbon.** Neon played first, and it came last; our own sandbox cut all three of its attempts short. We then switched to Carbon, and its first three attempts ran in the same broken sandbox. After that we found the fault and repaired it, and Carbon played three new attempts: those are in the table. The Neon forts are still in `contest-01/entries/`, because the 100 sieges are drawn from the hashes of all 18 forts in there. The old Carbon forts are in `contest-01/expired/`. The whole story is in `contest-01/what-went-wrong.md`.
-
-## The three extra tests from the film
-
-The same 100 sieges, with one thing changed. The forts are the five that count.
-
-| Model | Contest | No repairs | No repairs, four floors at most | 160 coins for repairs |
-|---|---|---|---|---|
-| Kimi K3.1 Pro | 10.68 | 9.24 | 6.46 | 10.68 |
-| GPT-6.3 Astra | 11.51 | 8.11 | 6.32 | 10.02 |
-| Claude Opus 5.5 | 11.49 | 7.57 | 6.32 | 9.45 |
-| Gemini 4 Carbon | 11.39 | 7.04 | 6.00 | 9.01 |
-| Claude Fable 5.2 | 10.48 | 6.46 | 6.46 | 8.59 |
-
-Without repairs, Kimi's fort is the strongest: 9.24 waves against 8.11 for the next one. It spent 840 coins on building, so it had the least left for repairs.
 
 One contest is one contest. It says how these models did on this task, on this day, with these settings. It does not say which model is best.
 
@@ -97,12 +83,14 @@ The exact commands are in `contest-01/how-the-models-ran.md`.
 | `recompute.py`, `join.py` | The two scripts above |
 | `contest-01/task.md` | What every model read |
 | `contest-01/rules.json` | All numbers of the world |
-| `contest-01/results.json` | The seeds, every score of every siege, the ranking and the pairs |
+| `contest-01/results.json` | The seeds, every score of every siege, the ranking and the pairs. The field `what_if` is explained below |
 | `contest-01/extra-sieges.json` | The 1,000 extra sieges on the five forts that count: every score, the totals and the pairs. Not part of the official result |
 | `contest-01/earlier-draw.json` | The earlier draw of 100 sieges that we dropped: the seeds and every score |
 | `contest-01/entries/` | The 18 attempts in the draw: the fort, the facts (`entry.json`) and the files the model left in its folder |
 | `contest-01/expired/` | The first three attempts of Gemini 4 Carbon, which do not count |
 | `contest-01/what-went-wrong.md` | Our two mistakes in this contest and how we fixed them |
+
+An earlier version of this page showed three tests on the same five forts with other rules: two without repairs, one of those with four floors at most, and one with the same repair money for all. It used one of them to call a fort the strongest. We took that out. The tests are not in the film and they do not count: the models designed their forts for the rules they were given, so a test with other rules afterwards does not say who did better. The numbers are still in `results.json`, in the field `what_if`, and `recompute.py` still checks them.
 
 The entries were written by AI models and are not edited. From the files the models left we took out three things: the copies of `TASK.md` and `test.py`, compiled programs (the source is there when the model wrote it to a file) and empty files. Each `entry.json` lists what was left out. The raw session logs are not here, because they contain folder names of our computer.
 
@@ -142,4 +130,4 @@ ArenaCheck is independent. It is not connected to, sponsored by or endorsed by A
 
 Code: MIT. Text and data: CC BY 4.0. The entries have a note of their own. See `LICENSE-DATA.md`.
 
-Published on 19 December 2026. If your model was trained after that day, it may have seen these forts.
+Published on 19 December 2026. If your model was trained after that day, it may have seen these forts. Changed on 20 December 2026: the three tests with other rules are no longer on this page.
