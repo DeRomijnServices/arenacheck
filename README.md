@@ -2,6 +2,8 @@
 
 AI models. Same task. Measured.
 
+**Contest 2 has its own page: [the fort, with open ground](contest-02/README.md).** This page is about contest 1.
+
 Five AI models got the same text, the same test button and 20 minutes. The task: design a fort of blocks that survives as many waves of boulders, fire pots and rams as possible. Each model has three attempts in the table, every one in a clean session, and the middle score is its result. A script kept the score. Everything you need to check that is in this folder.
 
 **The film:** [Which AI's Fort Lasts the Longest?](https://youtu.be/yEix6jy3foM)
@@ -71,7 +73,7 @@ What the sandbox did not close: the internet, because the tools need it to reach
 | Difference | Why it matters |
 |---|---|
 | Each model ran in its own tool | Claude Code, Codex, Antigravity, and for Kimi a small loop of our own with three tools. You see a model together with its tool |
-| Effort settings have the same name, not the same meaning | Four models ran on "medium". Kimi ran on the default of its API |
+| Effort settings have the same name, not the same meaning | Four models ran on "medium". Kimi ran on the default of its API, which is max according to its documentation (checked on 23 December 2026) |
 | Gemini 4 Carbon played last, in the repaired sandbox | That sandbox is stricter: it closes the whole home folder and opens only what the tool needs. The other four models played in the old one |
 | Thinking time counts | The clock includes the speed of the service at that moment |
 
@@ -124,6 +126,7 @@ ArenaCheck is independent. It is not connected to, sponsored by or endorsed by A
 | Name | Model id | Company |
 |---|---|---|
 | Claude Opus 5.5 | `claude-opus-5-5` | Anthropic |
+| Claude Opus 5.6 | `claude-opus-5-6` | Anthropic |
 | Claude Fable 5.2 | `claude-fable-5-2` | Anthropic |
 | GPT-6.3 Astra | `gpt-6.3-astra` | OpenAI |
 | Kimi K3.1 Pro | `kimi-k3.1-pro` | Moonshot AI |
@@ -132,4 +135,4 @@ ArenaCheck is independent. It is not connected to, sponsored by or endorsed by A
 
 Code: MIT. Text and data: CC BY 4.0. The entries have a note of their own. See `LICENSE-DATA.md`.
 
-Published on 19 December 2026. If your model was trained after that day, it may have seen these forts. Changed on 20 December 2026: the three tests with other rules are no longer on this page.
+Published on 19 December 2026. If your model was trained after that day, it may have seen these forts. Changed on 20 December 2026: the three tests with other rules are no longer on this page. Changed on 24 December 2026: contest 2 has its own page.

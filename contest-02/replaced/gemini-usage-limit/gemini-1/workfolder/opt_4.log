@@ -1,0 +1,41 @@
+[Seed 1] init cost=754 n=266 fast=3.450 train=3.666
+  -> GLOBAL BEST val=3.789 (train=3.666, cost=754)
+  [v=1 it=1] NEW BEST train=3.818 | val2000=3.939 (ram_d=1930/2000) | cost=766 (rep=234) n=266
+  [v=1 it=15] NEW BEST train=4.282 | val2000=4.313 (ram_d=1943/2000) | cost=866 (rep=134) n=270
+  [v=1 it=16] NEW BEST train=4.304 | val2000=4.329 (ram_d=1925/2000) | cost=858 (rep=142) n=270
+  [v=1 it=18] NEW BEST train=4.320 | val2000=4.343 (ram_d=1839/2000) | cost=986 (rep=14) n=290
+  [v=1 it=21] NEW BEST train=4.366 | val2000=4.400 (ram_d=1867/2000) | cost=1000 (rep=0) n=300
+  [v=1 it=23] NEW BEST train=4.412 | val2000=4.434 (ram_d=1867/2000) | cost=992 (rep=8) n=300
+  [v=1 it=25] NEW BEST train=4.452 | val2000=4.473 (ram_d=1851/2000) | cost=980 (rep=20) n=296
+  [v=1 it=28] NEW BEST train=4.644 | val2000=4.700 (ram_d=1807/2000) | cost=980 (rep=20) n=304
+  [v=1 it=37] NEW BEST train=4.710 | val2000=4.720 (ram_d=1625/2000) | cost=968 (rep=32) n=316
+  [v=1 it=44] NEW BEST train=4.742 | val2000=4.750 (ram_d=1590/2000) | cost=974 (rep=26) n=322
+  [v=1 it=49] NEW BEST train=4.852 | val2000=4.920 (ram_d=1581/2000) | cost=982 (rep=18) n=330
+  [v=1 it=52] NEW BEST train=5.132 | val2000=5.156 (ram_d=1556/2000) | cost=994 (rep=6) n=340
+  [v=1 it=60] NEW BEST train=5.188 | val2000=5.242 (ram_d=1418/2000) | cost=1000 (rep=0) n=346
+  [v=1 it=93] NEW BEST train=5.190 | val2000=5.255 (ram_d=1420/2000) | cost=998 (rep=2) n=344
+  [v=1 it=96] NEW BEST train=5.488 | val2000=5.471 (ram_d=1609/2000) | cost=774 (rep=226) n=328
+  [v=1 it=98] NEW BEST train=5.498 | val2000=5.484 (ram_d=1610/2000) | cost=782 (rep=218) n=336
+  [v=1 it=99] NEW BEST train=5.502 | val2000=5.498 (ram_d=1611/2000) | cost=786 (rep=214) n=340
+  [v=1 it=101] NEW BEST train=5.662 | val2000=5.695 (ram_d=1571/2000) | cost=802 (rep=198) n=348
+  [v=1 it=102] NEW BEST train=6.128 | val2000=6.222 (ram_d=1485/2000) | cost=818 (rep=182) n=356
+  [v=1 it=104] NEW BEST train=6.552 | val2000=6.619 (ram_d=866/2000) | cost=922 (rep=78) n=356
+  [v=1 it=105] NEW BEST train=6.560 | val2000=6.632 (ram_d=867/2000) | cost=926 (rep=74) n=356
+  [v=1 it=110] NEW BEST train=6.736 | val2000=6.787 (ram_d=665/2000) | cost=942 (rep=58) n=364
+  [v=1 it=112] NEW BEST train=6.738 | val2000=6.776 (ram_d=640/2000) | cost=950 (rep=50) n=368
+  [v=1 it=116] NEW BEST train=6.824 | val2000=6.859 (ram_d=653/2000) | cost=956 (rep=44) n=372
+  [v=1 it=119] NEW BEST train=6.914 | val2000=6.956 (ram_d=519/2000) | cost=964 (rep=36) n=380
+  [v=1 it=136] NEW BEST train=6.950 | val2000=6.941 (ram_d=412/2000) | cost=976 (rep=24) n=384
+  [v=1 it=137] NEW BEST train=6.976 | val2000=6.909 (ram_d=410/2000) | cost=974 (rep=26) n=382
+  [v=1 it=150] NEW BEST train=6.986 | val2000=6.985 (ram_d=409/2000) | cost=970 (rep=30) n=394
+  [v=1 it=152] NEW BEST train=7.028 | val2000=7.061 (ram_d=450/2000) | cost=962 (rep=38) n=394
+  [v=1 it=157] NEW BEST train=7.032 | val2000=7.058 (ram_d=436/2000) | cost=958 (rep=42) n=394
+  [v=1 it=160] NEW BEST train=7.034 | val2000=7.043 (ram_d=376/2000) | cost=966 (rep=34) n=394
+  [v=1 it=169] NEW BEST train=7.064 | val2000=7.079 (ram_d=422/2000) | cost=862 (rep=138) n=394
+  [v=1 it=177] NEW BEST train=7.134 | val2000=7.133 (ram_d=283/2000) | cost=878 (rep=122) n=402
+  [v=1 it=178] NEW BEST train=7.398 | val2000=7.427 (ram_d=310/2000) | cost=890 (rep=110) n=406
+  [v=1 it=183] NEW BEST train=7.650 | val2000=7.697 (ram_d=426/2000) | cost=906 (rep=94) n=406
+  [v=1 it=184] NEW BEST train=7.668 | val2000=7.720 (ram_d=461/2000) | cost=906 (rep=94) n=408
+[Seed 1 done] iters=192 valid=103 accepts=58 final_train=7.668
+
+FINAL GLOBAL BEST: train=7.668, val2000=7.720

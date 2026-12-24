@@ -1,0 +1,10 @@
+[Seed 0] init cost=804 n=268 fast=9.300 train=9.064
+  -> GLOBAL BEST val=9.148 (train=9.064, cost=804)
+  [v=0 it=1] NEW BEST train=9.224 | val2000=9.206 (ram_d=459/2000) | cost=828 (rep=172) n=276
+  [v=0 it=2] NEW BEST train=9.258 | val2000=9.238 (ram_d=491/2000) | cost=820 (rep=180) n=276
+  [v=0 it=19] NEW BEST train=9.310 | val2000=9.238 (ram_d=360/2000) | cost=804 (rep=196) n=284
+  [v=0 it=153] NEW BEST train=9.312 | val2000=9.213 (ram_d=418/2000) | cost=810 (rep=190) n=318
+  [v=0 it=154] NEW BEST train=9.332 | val2000=9.210 (ram_d=427/2000) | cost=814 (rep=186) n=318
+[Seed 0 done] iters=192 valid=139 accepts=46 final_train=9.330
+
+FINAL GLOBAL BEST: train=9.332, val2000=9.210

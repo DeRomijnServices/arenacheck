@@ -1,0 +1,11 @@
+Resume: train800=9.338 val3000=9.303 (ram_d=505/3000) cost=814 (rep=186) n=318
+  [P1 prio 1] train800=9.340 cost=814 (oid=80 prio -67->-30)
+  [P1 prio 3] train800=9.341 cost=814 (oid=82 prio 53->60)
+  [P1 prio 5] train800=9.344 cost=814 (oid=84 prio 68->15)
+  [P1 prio 6] train800=9.346 cost=814 (oid=85 prio 73->60)
+  [P1 prio 26] train800=9.350 cost=814 (oid=162 prio 76->-300)
+  [P1 prio 44] train800=9.364 cost=814 (oid=237 prio 64->-300)
+  [P1 prio 62] train800=9.366 cost=814 (oid=312 prio 32->60)
+  [P1 prio 63] train800=9.374 cost=814 (oid=313 prio 52->60)
+  [P1 prio 126] train800=9.375 cost=814 (oid=7 prio 35->60)
+FINAL2: train800=9.375 | val5000=9.312 (ram_d=829/5000) | cost=814 (rep=186) n=318

@@ -1,0 +1,5 @@
+[Seed 0] init cost=804 n=268 fast=9.300 train=9.064
+  -> GLOBAL BEST val=9.148 (train=9.064, cost=804)
+[Seed 0 done] iters=192 valid=125 accepts=41 final_train=9.056
+
+FINAL GLOBAL BEST: train=9.064, val2000=9.148

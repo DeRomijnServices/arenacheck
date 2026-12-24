@@ -1,0 +1,32 @@
+{
+ "breedte": 24,
+ "hoogte": 10,
+ "budget": 1000,
+ "kern_hp": 100,
+ "uitkraging": 2,
+ "max_golven": 40,
+ "kosten": {
+  "wood": 1,
+  "stone": 3,
+  "iron": 14
+ },
+ "sterkte": {
+  "wood": 30,
+  "stone": 80,
+  "iron": 240
+ },
+ "keien_basis": 4,
+ "keien_per_golf": 1,
+ "kei_schade": 60,
+ "kei_schade_per_golf": 6,
+ "spreiding": 1.6,
+ "top_min": 3.0,
+ "top_max": 9.0,
+ "ram_elke": 3,
+ "rammen": 2,
+ "ram_schade": 200,
+ "ram_schade_per_golf": 20,
+ "vuur_elke": 2,
+ "vuurpotten": 2,
+ "vuur_bereik": 8
+}

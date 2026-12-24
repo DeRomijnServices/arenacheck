@@ -1,0 +1,101 @@
+p0.1 k4 it6284 acc1494 train 9.421 val 9.138 cost 806 n314
+p0.1 k1 it6685 acc1517 train 9.280 val 9.078 cost 783 n285
+p0.1 k6 it6694 acc1545 train 9.103 val 8.880 cost 790 n315
+p0.1 k3 it6798 acc1458 train 9.287 val 9.025 cost 784 n313
+p0.1 k2 it6935 acc1504 train 8.645 val 8.521 cost 809 n334
+p0.1 k5 it6836 acc1462 train 8.821 val 8.648 cost 820 n343
+p0.1 k8 it6737 acc1605 train 8.863 val 8.744 cost 801 n290
+p0.1 k0 it6938 acc1531 train 8.855 val 8.542 cost 799 n285
+p0.1 k7 it6428 acc1559 train 8.914 val 8.701 cost 802 n315
+p0.1 k9 it6841 acc1512 train 9.322 val 9.059 cost 792 n304
+p0.2 k1 it13517 acc2958 train 9.591 val 9.453 cost 794 n284
+p0.2 k8 it13607 acc3021 train 9.577 val 9.470 cost 800 n303
+p0.2 k5 it13676 acc2922 train 9.029 val 8.824 cost 808 n338
+p0.2 k9 it13333 acc2887 train 9.127 val 8.909 cost 817 n291
+p0.2 k0 it13518 acc2979 train 9.173 val 9.013 cost 800 n308
+p0.2 k7 it13077 acc3024 train 9.089 val 8.920 cost 819 n321
+p0.2 k4 it13229 acc2936 train 9.154 val 8.976 cost 800 n316
+p0.2 k3 it13554 acc2899 train 9.269 val 9.085 cost 810 n328
+p0.2 k2 it13434 acc2932 train 9.520 val 9.329 cost 818 n326
+p0.2 k6 it13417 acc2957 train 9.315 val 9.099 cost 807 n311
+p0.3 k8 it20616 acc4411 train 9.414 val 9.199 cost 789 n292
+p0.3 k6 it20582 acc4311 train 9.440 val 9.203 cost 823 n293
+p0.3 k2 it20625 acc4285 train 9.351 val 9.123 cost 809 n327
+p0.3 k1 it20971 acc4369 train 9.529 val 9.296 cost 777 n299
+p0.3 k3 it20110 acc4187 train 9.655 val 9.446 cost 815 n331
+p0.3 k0 it19979 acc4330 train 9.423 val 9.287 cost 818 n315
+p0.3 k5 it20391 acc4282 train 9.520 val 9.247 cost 797 n343
+p0.3 k4 it20142 acc4301 train 9.658 val 9.420 cost 792 n316
+p0.3 k7 it19337 acc4359 train 9.489 val 9.224 cost 807 n334
+p0.3 k9 it20890 acc4299 train 9.595 val 9.413 cost 779 n283
+p0.4 k4 it27827 acc5692 train 9.510 val 9.357 cost 794 n291
+p0.4 k5 it27396 acc5602 train 9.528 val 9.377 cost 806 n318
+p0.4 k6 it28228 acc5599 train 9.560 val 9.302 cost 792 n304
+p0.4 k1 it28359 acc5710 train 9.674 val 9.377 cost 789 n297
+p0.4 k7 it27006 acc5675 train 9.590 val 9.380 cost 812 n314
+p0.4 k9 it28680 acc5689 train 9.308 val 9.190 cost 804 n292
+p0.4 k0 it27642 acc5670 train 9.813 val 9.554 cost 804 n314
+p0.4 k8 it27902 acc5718 train 9.735 val 9.534 cost 772 n310
+p0.4 k2 it27638 acc5559 train 9.424 val 9.232 cost 796 n310
+p0.4 k3 it27450 acc5536 train 9.613 val 9.354 cost 800 n312
+p0.5 k6 it35379 acc6796 train 9.845 val 9.573 cost 786 n300
+p0.5 k7 it34443 acc6904 train 9.743 val 9.584 cost 778 n306
+p0.5 k4 it35057 acc6910 train 9.598 val 9.406 cost 798 n310
+p0.5 k1 it35153 acc6899 train 9.801 val 9.594 cost 779 n311
+p0.5 k8 it35467 acc6938 train 9.710 val 9.597 cost 787 n309
+p0.5 k3 it34434 acc6744 train 9.576 val 9.371 cost 784 n304
+p0.5 k5 it35000 acc6926 train 9.617 val 9.446 cost 798 n309
+p0.5 k2 it35269 acc6845 train 9.820 val 9.639 cost 770 n286
+p0.5 k9 it36247 acc6932 train 9.733 val 9.541 cost 785 n293
+p0.5 k0 it35094 acc6941 train 9.829 val 9.568 cost 790 n294
+p0.6 k6 it41208 acc7918 train 9.383 val 9.202 cost 797 n320
+p0.6 k4 it41113 acc8008 train 9.764 val 9.497 cost 798 n320
+p0.6 k2 it40840 acc7946 train 9.619 val 9.349 cost 780 n328
+p0.6 k7 it40304 acc7965 train 9.687 val 9.349 cost 794 n318
+p0.6 k9 it42485 acc8048 train 9.675 val 9.464 cost 798 n302
+p0.6 k1 it40686 acc7946 train 9.634 val 9.355 cost 783 n320
+p0.6 k0 it40975 acc8110 train 9.533 val 9.349 cost 799 n309
+p0.6 k8 it41250 acc8064 train 9.485 val 9.250 cost 806 n320
+p0.6 k3 it40235 acc7798 train 9.645 val 9.328 cost 804 n324
+p0.6 k5 it40983 acc8031 train 9.678 val 9.382 cost 795 n291
+p0.7 k6 it47293 acc9027 train 9.622 val 9.317 cost 789 n283
+p0.7 k7 it46713 acc9070 train 9.645 val 9.398 cost 798 n318
+p0.7 k1 it46581 acc8934 train 9.781 val 9.430 cost 797 n304
+p0.7 k8 it46977 acc9043 train 9.682 val 9.437 cost 799 n331
+p0.7 k2 it46787 acc8939 train 9.667 val 9.427 cost 809 n329
+p0.7 k0 it46954 acc9184 train 9.769 val 9.498 cost 794 n298
+p0.7 k9 it48339 acc9102 train 9.665 val 9.541 cost 788 n300
+p0.7 k3 it46214 acc8902 train 9.868 val 9.525 cost 804 n316
+p0.7 k5 it47289 acc9079 train 9.717 val 9.492 cost 788 n298
+p0.7 k4 it46967 acc9048 train 9.646 val 9.432 cost 802 n318
+p0.8 k4 it52599 acc10020 train 9.827 val 9.606 cost 794 n298
+p0.8 k0 it52960 acc10223 train 9.754 val 9.497 cost 808 n294
+p0.8 k3 it51860 acc9799 train 9.763 val 9.445 cost 790 n307
+p0.8 k8 it52749 acc9984 train 9.817 val 9.559 cost 790 n304
+p0.8 k2 it52209 acc9886 train 9.733 val 9.537 cost 809 n323
+p0.8 k6 it53231 acc10017 train 9.893 val 9.620 cost 792 n288
+p0.8 k1 it52532 acc9901 train 9.661 val 9.483 cost 799 n308
+p0.8 k7 it52569 acc10024 train 9.785 val 9.533 cost 779 n295
+p0.8 k9 it53967 acc10082 train 9.869 val 9.641 cost 786 n304
+p0.8 k5 it53150 acc10005 train 9.833 val 9.461 cost 790 n312
+p0.9 k8 it59558 acc11057 train 9.926 val 9.611 cost 796 n298
+p0.9 k5 it59744 acc10970 train 9.954 val 9.703 cost 781 n303
+p0.9 k0 it59295 acc11249 train 9.809 val 9.560 cost 801 n305
+p0.9 k6 it59944 acc11002 train 9.929 val 9.646 cost 801 n315
+p0.9 k9 it60810 acc11103 train 9.882 val 9.690 cost 772 n286
+p0.9 k7 it59209 acc11069 train 9.976 val 9.685 cost 779 n289
+p0.9 k4 it58902 acc11010 train 9.861 val 9.533 cost 805 n321
+p0.9 k2 it58547 acc10909 train 9.872 val 9.560 cost 798 n322
+p0.9 k1 it58693 acc10890 train 9.912 val 9.681 cost 799 n315
+p0.9 k3 it58474 acc10805 train 9.933 val 9.571 cost 794 n306
+end k8 it66907 val 9.644 cost 796
+end k2 it65423 val 9.662 cost 793
+end k1 it65256 val 9.622 cost 801
+end k7 it66153 val 9.678 cost 782
+end k4 it65873 val 9.700 cost 800
+end k3 it65519 val 9.642 cost 800
+end k5 it66760 val 9.636 cost 796
+end k9 it67914 val 9.679 cost 786
+end k0 it65907 val 9.576 cost 803
+end k6 it66578 val 9.643 cost 794
+best 9.703

@@ -1,0 +1,52 @@
+{
+ "model_key": "gemini",
+ "attempt": 3,
+ "model_name": "Gemini 4 Carbon",
+ "model_id": "gemini-4-carbon-medium",
+ "tool": "Antigravity",
+ "tool_version": "1.5.27",
+ "effort": "medium",
+ "started": "2026-12-21 11:02:56",
+ "machine_load": [
+  2.0,
+  1.9,
+  2.2
+ ],
+ "exit_code": 3,
+ "seconds": 260.2,
+ "valid": true,
+ "cost": 768,
+ "rejected_because": [
+  "cannot read the file as JSON: FileNotFoundError"
+ ],
+ "repair_round": {
+  "code": 3,
+  "seconden": 257.8
+ },
+ "invalid_tests": [],
+ "refused_tests": 0,
+ "fort_sha256": "2680e6e13f3468596c1149ec7020463c0d66fe829ce7b66b4d43ea4dbc35d285",
+ "task_sha256": "6e786c7fcd0600079128343d5b8a355b1f64cf763efaea0a63f2c8f0d21bc432",
+ "judge_sha256": "3ca8ad28a39a454b5541b17eafc08211d0332b776137fa65c18f82d5e2955893",
+ "sandbox_profile_sha256": "ffc685ea3e6e0cb0a3264fde3f728abdb8818fad26900f4b91c9e841f9aea644",
+ "usage": {
+  "input": 0,
+  "from_cache": 0,
+  "output": 0,
+  "thinking": 0,
+  "usd_according_to_tool": null,
+  "turns": null
+ },
+ "tests": [],
+ "left_out": [
+  {
+   "file": "TASK.md",
+   "reason": "copy of the task"
+  },
+  {
+   "file": "test.py",
+   "reason": "test button"
+  }
+ ],
+ "does_not_count": "Attempts 2 and 3 stopped on the daily limit of Antigravity. By our rules the model then plays all three again."
+}
