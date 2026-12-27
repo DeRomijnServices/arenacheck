@@ -40,6 +40,10 @@ One contest is one contest. It says how these models did on this task, on this d
 
 Five AI models each designed a train bridge with 800 coins. After every crossing, the train got one ton heavier, until the bridge broke. The rules, the judge, all fifteen bridges and every test are in [train-bridge](train-bridge/). That page starts with the result, so watch the film first if you want to guess.
 
+## A test that stopped early: the snow globe
+
+Claude Opus 5.6 and Claude Opus 5.5 each designed a snow globe with a tiny city. We stopped before the shaking. The reason, the prompt and both answers are in [snow-globe](snow-globe/).
+
 ## Check it yourself
 
 ```

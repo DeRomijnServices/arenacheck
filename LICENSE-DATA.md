@@ -14,4 +14,11 @@
 | Our text and data | `README.md`, `task.md`, `rules.json`, `results.json`, `how-the-models-ran.md`, every `entry.json`, and the text and results in `trial/` and `search/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit "ArenaCheck" |
 | What the models made | every `bridge.json` in `entries/` and `trial/`, and everything in `workfolder/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as far as we hold any rights in it |
 
+## Snow globe
+
+| What | Where in `snow-globe/` | Licence |
+|---|---|---|
+| Our text and pictures | `README.md`, `prompt.txt`, both `.png` files | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit "ArenaCheck" |
+| What the models made | `globe-a-opus-5.6.txt`, `globe-b-opus-5.5.txt`, and the designs in the pictures | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as far as we hold any rights in it |
+
 About what the models made: written by the model named in `entry.json`, through the tool named there, and not edited by us. Model output may not be protected by copyright and may contain third-party material.

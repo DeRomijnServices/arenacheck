@@ -1,0 +1,43 @@
+Design a snow globe with a tiny city at night. The city is built from loose blocks. Nothing is glued.
+
+We will put your globe next to a globe by another designer and shake both in exactly the same way, harder and harder. The globe whose tower stays up longest wins. People will also look at both globes and pick the one they like best.
+
+THE BASE
+- The base is flat and round. Its center is x = 0, y = 0, and its top is z = 0. x is left to right, y is front to back, z is up.
+- At the start, every block must be completely on the base: every corner at a horizontal distance of at most 0.62 from the center.
+- The glass does not touch anything. It plays no part in the shaking.
+
+THE BLOCKS
+- Use at most 40 blocks. Every block is a box, lined up with the axes.
+- Every side of a block is at least 0.03 and at most 0.15 long.
+- Blocks may touch but not overlap, and may not go below z = 0. A block with nothing under it drops as soon as we start.
+- All blocks are made of the same solid material, so a bigger block is heavier. The friction coefficient between any two surfaces is 0.384.
+
+THE TOWER
+- Every tower block must be completely inside the tower square at the start: x from -0.15 to 0.15 and y from -0.15 to 0.15, corners included. Every block inside that square belongs to the tower.
+- The top of the tower must be at z = 0.90, not higher and not lower.
+
+THE REST OF THE CITY
+- Use at least 12 blocks outside the tower.
+- At the start, each of them must be completely outside the larger square with x from -0.35 to 0.35 and y from -0.35 to 0.35.
+- Nothing outside the tower may be higher than z = 0.30.
+
+POSITIONS
+- Rounding is fine: every position rule above has a tolerance of 0.002. The side lengths have no tolerance.
+
+THE SHAKING
+- We calculate the shaking with solid boxes. Gravity is 60 length units per second squared, pulling down along z. So a globe this size behaves like a real one with a tower about 15 centimeters tall.
+- In the calculation, any width or depth above 0.06 is made 1.5 percent smaller, so that neighbors do not jam. Blocks hardly bounce (restitution 0.0025) and lose a little speed on their own (damping 0.12 for moving, 0.2 for turning).
+- After half a second of rest, the base moves left and right along x in a smooth sine wave, two full swings per second. The peak acceleration grows evenly from 0 to 1.5 times gravity in 15 seconds. Then the shaking ends. A tower that is still up at that point beats a tower that fell.
+- The tower has fallen as soon as no tower block reaches above z = 0.825.
+- We shake every globe nine times, with tiny differences in timing that are the same for both globes. You win if your tower stays up longer in at least eight of the nine.
+
+THE LOOK
+- You choose a color for every block and the color of its lit windows, or null for no windows.
+- You also choose the color of the night sky behind the city and the color of the snow.
+
+You have one try and 20 minutes. Do not use any tools: an answer made with a tool does not count. Do not mention who you are. Reply with one JSON object and nothing else. A code block around it is fine. Use this form, with exactly these fields, at the top level and in every block, and no others:
+
+{"sky": "#rrggbb", "snow": "#rrggbb", "blocks": [{"x": 0.45, "y": 0.10, "z": 0.00, "width": 0.10, "depth": 0.12, "height": 0.08, "color": "#rrggbb", "windows": "#rrggbb"}]}
+
+x and y are the center of the block. z is the height of its bottom. width is along x, depth along y, height along z. Colors may use uppercase or lowercase. This example shows only the form, not a good design.
