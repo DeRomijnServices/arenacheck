@@ -1,0 +1,33 @@
+{
+ "tons": 632,
+ "coins": 799.9,
+ "seconds": 10800,
+ "searches": 6,
+ "best_start": "arch",
+ "per_search": {
+  "arch-4": {
+   "tons": 576,
+   "coins": 797.8
+  },
+  "arch-5": {
+   "tons": 564,
+   "coins": 798.6
+  },
+  "arch-6": {
+   "tons": 528,
+   "coins": 799.8
+  },
+  "arch-7": {
+   "tons": 632,
+   "coins": 799.9
+  },
+  "over-4": {
+   "tons": 408,
+   "coins": 799.9
+  },
+  "under-4": {
+   "tons": 480,
+   "coins": 797.1
+  }
+ }
+}

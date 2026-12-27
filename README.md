@@ -36,6 +36,10 @@ It is close enough to say this too: in an earlier draw of 100 sieges, which we d
 
 One contest is one contest. It says how these models did on this task, on this day, with these settings. It does not say which model is best.
 
+## Another contest: the train bridge
+
+Five AI models each designed a train bridge with 800 coins. After every crossing, the train got one ton heavier, until the bridge broke. The rules, the judge, all fifteen bridges and every test are in [train-bridge](train-bridge/). That page starts with the result, so watch the film first if you want to guess.
+
 ## Check it yourself
 
 ```

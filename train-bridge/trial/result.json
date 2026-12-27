@@ -1,0 +1,13 @@
+{
+ "model": "GPT-6.3 Astra",
+ "played": "2026-12-23 19:24:29",
+ "tons": 889,
+ "coins": 1000.0,
+ "budget": 1000,
+ "upper_limit": 676,
+ "lower_limit": 60,
+ "strongest_known_before": 752,
+ "counts": false,
+ "bridge_sha256": "a0753862f643c7024f2a857f3efd5bc7826b6af9edeb37a5fea07b637d36b89f",
+ "judge_sha256": "d7a5edb1cae1f14e04a98a2f4c26c66d13810df8ac0ffb04cbf508a75acb6715"
+}

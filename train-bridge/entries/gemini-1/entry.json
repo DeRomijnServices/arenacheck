@@ -1,0 +1,741 @@
+{
+ "model_key": "gemini",
+ "attempt": 1,
+ "model_name": "Gemini 4 Carbon",
+ "model_id": "gemini-4-carbon-medium",
+ "tool": "Antigravity",
+ "tool_version": "1.5.27",
+ "tool_sha256": "55432efe2bd326182fcdba1d7492a31e2e5b10ce8282beee6e3951e25131ffd3",
+ "effort": "medium",
+ "started": "2026-12-25 07:06:37",
+ "ended": "2026-12-25 07:26:39",
+ "machine_load": [
+  2.7,
+  3.2,
+  5.6
+ ],
+ "exit_code": "time was up",
+ "seconds": 1200.0,
+ "valid": true,
+ "cost": 799.3,
+ "rejected_because": [],
+ "invalid_tests": [],
+ "refused_tests": 0,
+ "bridge_sha256": "65e67c75ddb9e2203d5342f2c42850984368d4a8b01e120058834f8b8478b3f4",
+ "task_sha256": "88619ab50a664145471407f12e4b081205db674eea1154b766029fcac4bd1aaa",
+ "judge_sha256": "4626a17dfa8ea2257b0fa9d5b5fcd226d8a32ac7e15cf3ec2db7db8930399eed",
+ "sandbox_profile_sha256": "f6376ebd7348e2ba2bd441f13c7d491781e5f8d6018acc56bc6aec04cf5be41c",
+ "computer_memory": {
+  "measurements": 80,
+  "tightest_moment": "normal",
+  "least_memory_that_could_be_freed_at_once_gb": 2.4
+ },
+ "usage": {
+  "input": 160755,
+  "from_cache": 1775386,
+  "output": 107277,
+  "thinking": 49582,
+  "usd_according_to_tool": null,
+  "turns": null
+ },
+ "tests": [
+  {
+   "time": "07:19:39",
+   "score": 325,
+   "cost": 783.9,
+   "broke": [
+    "with a 325-ton train, front axle at T11: beam 70 (wood, T1-m2) breaks, pulled with 40.1 t, limit 40.0 t",
+    "with a 326-ton train, front axle at T7: beam 16 (steel, L2-c2) breaks, pushed with 95.7 t, limit 93.7 t",
+    "with a 326-ton train, front axle at T7: beam 90 (wood, c3-c4) breaks, pulled with 80.5 t, limit 40.0 t",
+    "with a 326-ton train, front axle at T7: beam 62 (wood, c2-n3) breaks, pulled with 74.0 t, limit 40.0 t",
+    "with a 326-ton train, front axle at T7: joint T2 moves more than 1 m, the bridge collapses"
+   ],
+   "bridge": {
+    "joints": {
+     "k1": [
+      3.2,
+      -4.8
+     ],
+     "rk1": [
+      44.8,
+      -4.8
+     ],
+     "m2": [
+      8.0,
+      -4.0
+     ],
+     "rm2": [
+      40.0,
+      -4.0
+     ],
+     "m3": [
+      12.0,
+      -4.2
+     ],
+     "rm3": [
+      36.0,
+      -4.2
+     ],
+     "m4": [
+      16.0,
+      -4.2
+     ],
+     "rm4": [
+      32.0,
+      -4.2
+     ],
+     "m5": [
+      20.0,
+      -4.2
+     ],
+     "rm5": [
+      28.0,
+      -4.2
+     ],
+     "n3": [
+      12.0,
+      -7.2
+     ],
+     "rn3": [
+      36.0,
+      -7.2
+     ],
+     "n4": [
+      16.0,
+      -8.0
+     ],
+     "rn4": [
+      32.0,
+      -8.0
+     ],
+     "n5": [
+      20.0,
+      -8.2
+     ],
+     "rn5": [
+      28.0,
+      -8.2
+     ],
+     "c2": [
+      8.0,
+      -8.2
+     ],
+     "rc2": [
+      40.0,
+      -8.2
+     ],
+     "c3": [
+      12.0,
+      -9.8
+     ],
+     "rc3": [
+      36.0,
+      -9.8
+     ],
+     "c4": [
+      16.0,
+      -11.0
+     ],
+     "rc4": [
+      32.0,
+      -11.0
+     ],
+     "c5": [
+      20.0,
+      -11.7
+     ],
+     "rc5": [
+      28.0,
+      -11.7
+     ],
+     "m6": [
+      24.0,
+      -4.2
+     ],
+     "n6": [
+      24.0,
+      -8.2
+     ],
+     "c6": [
+      24.0,
+      -12.0
+     ]
+    },
+    "beams": [
+     [
+      "L2",
+      "k1",
+      "wood"
+     ],
+     [
+      "L2",
+      "k1",
+      "wood"
+     ],
+     [
+      "L2",
+      "k1",
+      "wood"
+     ],
+     [
+      "R2",
+      "rk1",
+      "wood"
+     ],
+     [
+      "R2",
+      "rk1",
+      "wood"
+     ],
+     [
+      "R2",
+      "rk1",
+      "wood"
+     ],
+     [
+      "L1",
+      "k1",
+      "wood"
+     ],
+     [
+      "R1",
+      "rk1",
+      "wood"
+     ],
+     [
+      "k1",
+      "T1",
+      "wood"
+     ],
+     [
+      "k1",
+      "T1",
+      "wood"
+     ],
+     [
+      "rk1",
+      "T11",
+      "wood"
+     ],
+     [
+      "rk1",
+      "T11",
+      "wood"
+     ],
+     [
+      "k1",
+      "m2",
+      "wood"
+     ],
+     [
+      "k1",
+      "m2",
+      "wood"
+     ],
+     [
+      "rk1",
+      "rm2",
+      "wood"
+     ],
+     [
+      "rk1",
+      "rm2",
+      "wood"
+     ],
+     [
+      "L2",
+      "c2",
+      "steel"
+     ],
+     [
+      "R2",
+      "rc2",
+      "steel"
+     ],
+     [
+      "T2",
+      "m2",
+      "wood"
+     ],
+     [
+      "T2",
+      "m2",
+      "wood"
+     ],
+     [
+      "T2",
+      "m2",
+      "wood"
+     ],
+     [
+      "T10",
+      "rm2",
+      "wood"
+     ],
+     [
+      "T10",
+      "rm2",
+      "wood"
+     ],
+     [
+      "T10",
+      "rm2",
+      "wood"
+     ],
+     [
+      "m2",
+      "c2",
+      "wood"
+     ],
+     [
+      "m2",
+      "c2",
+      "wood"
+     ],
+     [
+      "rm2",
+      "rc2",
+      "wood"
+     ],
+     [
+      "rm2",
+      "rc2",
+      "wood"
+     ],
+     [
+      "T3",
+      "m3",
+      "wood"
+     ],
+     [
+      "T3",
+      "m3",
+      "wood"
+     ],
+     [
+      "T9",
+      "rm3",
+      "wood"
+     ],
+     [
+      "T9",
+      "rm3",
+      "wood"
+     ],
+     [
+      "m3",
+      "n3",
+      "wood"
+     ],
+     [
+      "rm3",
+      "rn3",
+      "wood"
+     ],
+     [
+      "n3",
+      "c3",
+      "wood"
+     ],
+     [
+      "rn3",
+      "rc3",
+      "wood"
+     ],
+     [
+      "T4",
+      "m4",
+      "wood"
+     ],
+     [
+      "T4",
+      "m4",
+      "wood"
+     ],
+     [
+      "T8",
+      "rm4",
+      "wood"
+     ],
+     [
+      "T8",
+      "rm4",
+      "wood"
+     ],
+     [
+      "m4",
+      "n4",
+      "wood"
+     ],
+     [
+      "rm4",
+      "rn4",
+      "wood"
+     ],
+     [
+      "n4",
+      "c4",
+      "wood"
+     ],
+     [
+      "rn4",
+      "rc4",
+      "wood"
+     ],
+     [
+      "T5",
+      "m5",
+      "wood"
+     ],
+     [
+      "T5",
+      "m5",
+      "wood"
+     ],
+     [
+      "T7",
+      "rm5",
+      "wood"
+     ],
+     [
+      "T7",
+      "rm5",
+      "wood"
+     ],
+     [
+      "m5",
+      "n5",
+      "wood"
+     ],
+     [
+      "rm5",
+      "rn5",
+      "wood"
+     ],
+     [
+      "n5",
+      "c5",
+      "wood"
+     ],
+     [
+      "rn5",
+      "rc5",
+      "wood"
+     ],
+     [
+      "m2",
+      "m3",
+      "wood"
+     ],
+     [
+      "rm2",
+      "rm3",
+      "wood"
+     ],
+     [
+      "m3",
+      "m4",
+      "wood"
+     ],
+     [
+      "rm3",
+      "rm4",
+      "wood"
+     ],
+     [
+      "m4",
+      "m5",
+      "wood"
+     ],
+     [
+      "m4",
+      "m5",
+      "wood"
+     ],
+     [
+      "rm4",
+      "rm5",
+      "wood"
+     ],
+     [
+      "rm4",
+      "rm5",
+      "wood"
+     ],
+     [
+      "m5",
+      "m6",
+      "wood"
+     ],
+     [
+      "rm5",
+      "m6",
+      "wood"
+     ],
+     [
+      "c2",
+      "n3",
+      "wood"
+     ],
+     [
+      "rc2",
+      "rn3",
+      "wood"
+     ],
+     [
+      "n3",
+      "n4",
+      "wood"
+     ],
+     [
+      "rn3",
+      "rn4",
+      "wood"
+     ],
+     [
+      "n4",
+      "n5",
+      "wood"
+     ],
+     [
+      "rn4",
+      "rn5",
+      "wood"
+     ],
+     [
+      "n5",
+      "n6",
+      "wood"
+     ],
+     [
+      "rn5",
+      "n6",
+      "wood"
+     ],
+     [
+      "T1",
+      "m2",
+      "wood"
+     ],
+     [
+      "T11",
+      "rm2",
+      "wood"
+     ],
+     [
+      "T2",
+      "m3",
+      "wood"
+     ],
+     [
+      "T2",
+      "m3",
+      "wood"
+     ],
+     [
+      "T10",
+      "rm3",
+      "wood"
+     ],
+     [
+      "T10",
+      "rm3",
+      "wood"
+     ],
+     [
+      "T3",
+      "m4",
+      "wood"
+     ],
+     [
+      "T9",
+      "rm4",
+      "wood"
+     ],
+     [
+      "T4",
+      "m5",
+      "wood"
+     ],
+     [
+      "T4",
+      "m5",
+      "wood"
+     ],
+     [
+      "T8",
+      "rm5",
+      "wood"
+     ],
+     [
+      "T8",
+      "rm5",
+      "wood"
+     ],
+     [
+      "T5",
+      "m6",
+      "wood"
+     ],
+     [
+      "T7",
+      "m6",
+      "wood"
+     ],
+     [
+      "m5",
+      "T6",
+      "wood"
+     ],
+     [
+      "rm5",
+      "T6",
+      "wood"
+     ],
+     [
+      "T0",
+      "c2",
+      "cable"
+     ],
+     [
+      "T12",
+      "rc2",
+      "cable"
+     ],
+     [
+      "c2",
+      "c3",
+      "wood"
+     ],
+     [
+      "rc2",
+      "rc3",
+      "wood"
+     ],
+     [
+      "c3",
+      "c4",
+      "wood"
+     ],
+     [
+      "rc3",
+      "rc4",
+      "wood"
+     ],
+     [
+      "c4",
+      "c5",
+      "cable"
+     ],
+     [
+      "rc4",
+      "rc5",
+      "cable"
+     ],
+     [
+      "c5",
+      "c6",
+      "cable"
+     ],
+     [
+      "c5",
+      "c6",
+      "cable"
+     ],
+     [
+      "rc5",
+      "c6",
+      "cable"
+     ],
+     [
+      "rc5",
+      "c6",
+      "cable"
+     ],
+     [
+      "T0",
+      "c3",
+      "cable"
+     ],
+     [
+      "T12",
+      "rc3",
+      "cable"
+     ],
+     [
+      "T0",
+      "c4",
+      "cable"
+     ],
+     [
+      "T12",
+      "rc4",
+      "cable"
+     ],
+     [
+      "T0",
+      "c5",
+      "cable"
+     ],
+     [
+      "T12",
+      "rc5",
+      "cable"
+     ],
+     [
+      "T0",
+      "c6",
+      "wood"
+     ],
+     [
+      "T12",
+      "c6",
+      "wood"
+     ],
+     [
+      "T6",
+      "m6",
+      "wood"
+     ],
+     [
+      "m6",
+      "n6",
+      "wood"
+     ],
+     [
+      "m6",
+      "n6",
+      "wood"
+     ],
+     [
+      "n6",
+      "c6",
+      "wood"
+     ],
+     [
+      "n6",
+      "c6",
+      "wood"
+     ]
+    ]
+   }
+  }
+ ],
+ "left_out": [
+  {
+   "file": "TASK.md",
+   "reason": "copy of the task",
+   "bytes": 12701
+  },
+  {
+   "file": "libsim.dylib",
+   "reason": "not a text file",
+   "bytes": 55328
+  },
+  {
+   "file": "test.py",
+   "reason": "test button",
+   "bytes": 788
+  }
+ ]
+}

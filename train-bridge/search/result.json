@@ -1,0 +1,29 @@
+{
+ "tons": 513,
+ "coins": 795.0,
+ "bridges_calculated": 6748784,
+ "seconds": 1200,
+ "best_start": "arch",
+ "per_start": {
+  "arch": {
+   "tons": 513,
+   "coins": 795.0,
+   "bridges_calculated": 1526071
+  },
+  "under": {
+   "tons": 440,
+   "coins": 798.3,
+   "bridges_calculated": 1311107
+  },
+  "over": {
+   "tons": 368,
+   "coins": 796.3,
+   "bridges_calculated": 1690570
+  },
+  "hang": {
+   "tons": 350,
+   "coins": 799.3,
+   "bridges_calculated": 2221036
+  }
+ }
+}

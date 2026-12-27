@@ -1,0 +1,452 @@
+{
+ "model_key": "fable",
+ "attempt": 3,
+ "model_name": "Claude Fable 5.2",
+ "model_id": "claude-fable-5-2",
+ "tool": "Claude Code",
+ "tool_version": "2.1.357 (Claude Code)",
+ "tool_sha256": "c48f67bce7a56f3ee13922cb03cc0e5eaf5ced60bd23b4b367d9c77e6dc9d091",
+ "effort": "medium",
+ "started": "2026-12-25 09:28:30",
+ "ended": "2026-12-25 09:33:01",
+ "machine_load": [
+  2.6,
+  4.5,
+  5.0
+ ],
+ "exit_code": 0,
+ "seconds": 269.8,
+ "valid": true,
+ "cost": 751.7,
+ "rejected_because": [],
+ "invalid_tests": [],
+ "refused_tests": 0,
+ "bridge_sha256": "872eab09393a65bd9a8b703c056061c07d17e37865f43267568eb100873c0442",
+ "task_sha256": "88619ab50a664145471407f12e4b081205db674eea1154b766029fcac4bd1aaa",
+ "judge_sha256": "4626a17dfa8ea2257b0fa9d5b5fcd226d8a32ac7e15cf3ec2db7db8930399eed",
+ "sandbox_profile_sha256": "dafe597d5b38289179ac9e71e641cf44f7a6d42bce1e111bb9f91920b968a18a",
+ "computer_memory": {
+  "measurements": 18,
+  "tightest_moment": "normal",
+  "least_memory_that_could_be_freed_at_once_gb": 3.9
+ },
+ "programs_we_stopped": [
+  "132 seconds: memory, 2.2 GB: /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacO",
+  "137 seconds: memory, 2.2 GB: /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacO"
+ ],
+ "usage": {
+  "input": 25953,
+  "from_cache": 235118,
+  "output": 14865,
+  "thinking": 8468,
+  "usd_according_to_tool": 1.0567116,
+  "turns": 10
+ },
+ "tests": [
+  {
+   "time": "09:32:55",
+   "score": 200,
+   "cost": 751.7,
+   "broke": [
+    "with a 201-ton train, front axle at 8 m past T12: beam 31 (wood, T4-A5) breaks, pushed with 12.4 t, limit 12.3 t",
+    "with a 201-ton train, front axle at 8 m past T12: beam 32 (wood, T4-A5) breaks, pushed with 24.9 t, limit 12.3 t",
+    "with a 201-ton train, front axle at 8 m past T12: joint T1 moves more than 1 m, the bridge collapses"
+   ],
+   "bridge": {
+    "joints": {
+     "A1": [
+      3.0,
+      2.3
+     ],
+     "A2": [
+      6.1,
+      4.5
+     ],
+     "A3": [
+      9.4,
+      6.3
+     ],
+     "A4": [
+      12.9,
+      7.9
+     ],
+     "A5": [
+      16.5,
+      9.0
+     ],
+     "A6": [
+      20.2,
+      9.8
+     ],
+     "A7": [
+      24.0,
+      10.0
+     ],
+     "A8": [
+      27.8,
+      9.8
+     ],
+     "A9": [
+      31.5,
+      9.0
+     ],
+     "A10": [
+      35.1,
+      7.9
+     ],
+     "A11": [
+      38.6,
+      6.3
+     ],
+     "A12": [
+      41.9,
+      4.5
+     ],
+     "A13": [
+      45.0,
+      2.3
+     ]
+    },
+    "beams": [
+     [
+      "T0",
+      "A1",
+      "steel"
+     ],
+     [
+      "T0",
+      "A1",
+      "steel"
+     ],
+     [
+      "A1",
+      "A2",
+      "steel"
+     ],
+     [
+      "A1",
+      "A2",
+      "steel"
+     ],
+     [
+      "A2",
+      "A3",
+      "steel"
+     ],
+     [
+      "A2",
+      "A3",
+      "steel"
+     ],
+     [
+      "A3",
+      "A4",
+      "steel"
+     ],
+     [
+      "A4",
+      "A5",
+      "steel"
+     ],
+     [
+      "A5",
+      "A6",
+      "steel"
+     ],
+     [
+      "A6",
+      "A7",
+      "steel"
+     ],
+     [
+      "A7",
+      "A8",
+      "steel"
+     ],
+     [
+      "A8",
+      "A9",
+      "steel"
+     ],
+     [
+      "A9",
+      "A10",
+      "steel"
+     ],
+     [
+      "A10",
+      "A11",
+      "steel"
+     ],
+     [
+      "A11",
+      "A12",
+      "steel"
+     ],
+     [
+      "A11",
+      "A12",
+      "steel"
+     ],
+     [
+      "A12",
+      "A13",
+      "steel"
+     ],
+     [
+      "A12",
+      "A13",
+      "steel"
+     ],
+     [
+      "A13",
+      "T12",
+      "steel"
+     ],
+     [
+      "A13",
+      "T12",
+      "steel"
+     ],
+     [
+      "T1",
+      "A1",
+      "wood"
+     ],
+     [
+      "T1",
+      "A2",
+      "wood"
+     ],
+     [
+      "T2",
+      "A1",
+      "wood"
+     ],
+     [
+      "T2",
+      "A2",
+      "wood"
+     ],
+     [
+      "T2",
+      "A3",
+      "wood"
+     ],
+     [
+      "T3",
+      "A2",
+      "wood"
+     ],
+     [
+      "T3",
+      "A3",
+      "wood"
+     ],
+     [
+      "T3",
+      "A4",
+      "wood"
+     ],
+     [
+      "T3",
+      "A4",
+      "wood"
+     ],
+     [
+      "T4",
+      "A4",
+      "wood"
+     ],
+     [
+      "T4",
+      "A4",
+      "wood"
+     ],
+     [
+      "T4",
+      "A5",
+      "wood"
+     ],
+     [
+      "T4",
+      "A5",
+      "wood"
+     ],
+     [
+      "T5",
+      "A5",
+      "wood"
+     ],
+     [
+      "T5",
+      "A5",
+      "wood"
+     ],
+     [
+      "T5",
+      "A5",
+      "wood"
+     ],
+     [
+      "T5",
+      "A6",
+      "wood"
+     ],
+     [
+      "T5",
+      "A7",
+      "wood"
+     ],
+     [
+      "T5",
+      "A7",
+      "wood"
+     ],
+     [
+      "T5",
+      "A7",
+      "wood"
+     ],
+     [
+      "T6",
+      "A6",
+      "wood"
+     ],
+     [
+      "T6",
+      "A7",
+      "wood"
+     ],
+     [
+      "T6",
+      "A7",
+      "wood"
+     ],
+     [
+      "T6",
+      "A8",
+      "wood"
+     ],
+     [
+      "T6",
+      "A8",
+      "wood"
+     ],
+     [
+      "T6",
+      "A8",
+      "wood"
+     ],
+     [
+      "T6",
+      "A8",
+      "wood"
+     ],
+     [
+      "T7",
+      "A8",
+      "wood"
+     ],
+     [
+      "T7",
+      "A8",
+      "wood"
+     ],
+     [
+      "T7",
+      "A9",
+      "wood"
+     ],
+     [
+      "T7",
+      "A9",
+      "wood"
+     ],
+     [
+      "T7",
+      "A9",
+      "wood"
+     ],
+     [
+      "T7",
+      "A9",
+      "wood"
+     ],
+     [
+      "T8",
+      "A9",
+      "wood"
+     ],
+     [
+      "T8",
+      "A9",
+      "wood"
+     ],
+     [
+      "T8",
+      "A10",
+      "wood"
+     ],
+     [
+      "T8",
+      "A10",
+      "wood"
+     ],
+     [
+      "T9",
+      "A10",
+      "wood"
+     ],
+     [
+      "T9",
+      "A11",
+      "wood"
+     ],
+     [
+      "T9",
+      "A12",
+      "wood"
+     ],
+     [
+      "T10",
+      "A11",
+      "wood"
+     ],
+     [
+      "T10",
+      "A12",
+      "wood"
+     ],
+     [
+      "T10",
+      "A13",
+      "wood"
+     ],
+     [
+      "T11",
+      "A12",
+      "wood"
+     ],
+     [
+      "T11",
+      "A13",
+      "wood"
+     ]
+    ]
+   }
+  }
+ ],
+ "left_out": [
+  {
+   "file": "TASK.md",
+   "reason": "copy of the task",
+   "bytes": 12701
+  },
+  {
+   "file": "test.py",
+   "reason": "test button",
+   "bytes": 788
+  }
+ ]
+}

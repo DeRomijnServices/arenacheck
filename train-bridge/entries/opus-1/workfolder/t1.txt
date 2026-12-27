@@ -1,0 +1,8 @@
+Test 1 of 10: score 561. Cost 791.3 of 800.
+with a 562-ton train, front axle at 4 m past T12: beam 36 (cable, j0-T9) breaks, pulled with 100.1 t, limit 100.0 t
+with a 562-ton train, front axle at 4 m past T12: beam 37 (cable, j0-T9) breaks, pulled with 200.1 t, limit 100.0 t
+with a 562-ton train, front axle at 4 m past T12: joint T5 moves more than 1 m, the bridge collapses
+W562 p13 breaks el36 m2 1.0011
+W562 p13 breaks el37 m2 2.0009
+W562 p13 displacement
+geo 1 cost 791.34 smooth 563.40 exact 561 joints 14

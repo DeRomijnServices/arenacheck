@@ -1,0 +1,54 @@
+{
+ "budget": 800,
+ "piece": 4,
+ "pieces": 12,
+ "walls": [
+  -4,
+  -8
+ ],
+ "bank": 12,
+ "low": -12,
+ "high": 16,
+ "max_joints": 40,
+ "max_beams": 150,
+ "min_length": 0.5,
+ "max_length": 30,
+ "materials": {
+  "wood": {
+   "price": 1,
+   "weight": 0.05,
+   "pull": 40,
+   "push": 40,
+   "buckle": 1000,
+   "stiffness": 10000
+  },
+  "steel": {
+   "price": 5,
+   "weight": 0.1,
+   "pull": 200,
+   "push": 200,
+   "buckle": 6000,
+   "stiffness": 80000
+  },
+  "cable": {
+   "price": 1.5,
+   "weight": 0.02,
+   "pull": 100,
+   "push": 0,
+   "buckle": 0,
+   "stiffness": 20000
+  }
+ },
+ "track": {
+  "weight": 0.25,
+  "pull": 150,
+  "push": 150,
+  "stiffness": 80000
+ },
+ "move": 1.0,
+ "loco": 12,
+ "car": 2,
+ "cars": 4,
+ "step": 1,
+ "most": 2000
+}

@@ -1,0 +1,6 @@
+Test 2 of 10: score 680. Cost 798.6 of 800.
+with a 681-ton train, front axle at T9: beam 51 (wood, j9-L1) breaks, pushed with 40.1 t, limit 40.0 t
+with a 681-ton train, front axle at T9: beam 52 (wood, j9-L1) breaks, pushed with 53.5 t, limit 40.0 t
+with a 681-ton train, front axle at T9: beam 53 (wood, j9-L1) breaks, pushed with 80.2 t, limit 40.0 t
+with a 681-ton train, front axle at T9: beam 54 (wood, j9-L1) breaks, pushed with 160.2 t, limit 40.0 t
+with a 681-ton train, front axle at T9: joint T1 moves more than 1 m, the bridge collapses

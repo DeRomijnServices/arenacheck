@@ -1,0 +1,10 @@
+start valid 1 W 691.8 cost 799.8
+0s it 64 ac 10 W 659.0 c 814.0 best 0.00 nj 22 nb 55
+6s it 486912 ac 68657 W 541.3 c 787.0 best 640.16 nj 14 nb 39
+13s it 1038528 ac 132483 W 606.7 c 803.5 best 648.66 nj 18 nb 47
+19s it 1589824 ac 185458 W 634.9 c 786.6 best 656.14 nj 18 nb 50
+25s it 2105920 ac 231484 W 636.5 c 799.2 best 659.16 nj 15 nb 42
+31s it 2625728 ac 266517 W 641.8 c 794.3 best 659.16 nj 17 nb 47
+38s it 3428544 ac 305543 W 657.1 c 799.8 best 660.32 nj 17 nb 45
+44s it 4339520 ac 339293 W 672.0 c 798.3 best 672.48 nj 19 nb 49
+END c2 best 672.48 cost 799.48 exact 672 it 5406912

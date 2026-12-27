@@ -1,0 +1,155 @@
+{
+ "lot": "6d8ba169ce102466a99fdf4b52a472a775bc463a7ef1674fc7f8ba80f01927bb",
+ "draw": {
+  "fable": "2856347b3e9cd8ae4ac153148acb213b08dee79cedbb9be0dc1d3644cd312c5d",
+  "gemini": "066ce412b46f65ff0c00e764f25758d5e201f1e5ade527916ba6cfbd55933b96",
+  "gpt": "12bf7641c7672614a97da90575ab0e48f8445a1756ec648dfd5976f084ec1262",
+  "kimi": "2c0ca187afd6e32c0be667f3a244e3283258a3369416aeb999e5a0be5ec994b7",
+  "opus": "78098027082ca635f6248deb019d9d88199ce85f9f28e7cc9244778dc23d6e1c"
+ },
+ "attempts": {
+  "fable-1": {
+   "tons": 481,
+   "cost": 792.3,
+   "valid": true
+  },
+  "fable-2": {
+   "tons": 296,
+   "cost": 796.6,
+   "valid": true
+  },
+  "fable-3": {
+   "tons": 200,
+   "cost": 751.7,
+   "valid": true
+  },
+  "gemini-1": {
+   "tons": 420,
+   "cost": 799.3,
+   "valid": true
+  },
+  "gemini-2": {
+   "tons": 513,
+   "cost": 798.8,
+   "valid": true
+  },
+  "gemini-3": {
+   "tons": 492,
+   "cost": 797.1,
+   "valid": true
+  },
+  "gpt-1": {
+   "tons": 640,
+   "cost": 799.2,
+   "valid": true
+  },
+  "gpt-2": {
+   "tons": 668,
+   "cost": 797.2,
+   "valid": true
+  },
+  "gpt-3": {
+   "tons": 645,
+   "cost": 798.0,
+   "valid": true
+  },
+  "kimi-1": {
+   "tons": 61,
+   "cost": 697.9,
+   "valid": true
+  },
+  "kimi-2": {
+   "tons": 0,
+   "cost": 790.6,
+   "valid": true
+  },
+  "kimi-3": {
+   "tons": 225,
+   "cost": 797.7,
+   "valid": true
+  },
+  "opus-1": {
+   "tons": 692,
+   "cost": 797.1,
+   "valid": true
+  },
+  "opus-2": {
+   "tons": 692,
+   "cost": 800.0,
+   "valid": true
+  },
+  "opus-3": {
+   "tons": 696,
+   "cost": 799.1,
+   "valid": true
+  }
+ },
+ "counts": {
+  "fable": 2,
+  "gemini": 3,
+  "gpt": 3,
+  "kimi": 1,
+  "opus": 1
+ },
+ "ranking": [
+  [
+   "opus",
+   1,
+   692,
+   797.1,
+   "tons"
+  ],
+  [
+   "gpt",
+   3,
+   645,
+   798.0,
+   "tons"
+  ],
+  [
+   "gemini",
+   3,
+   492,
+   797.1,
+   "tons"
+  ],
+  [
+   "fable",
+   2,
+   296,
+   796.6,
+   "tons"
+  ],
+  [
+   "kimi",
+   1,
+   61,
+   697.9,
+   null
+  ]
+ ],
+ "names": {
+  "opus": "Claude Opus 5.6",
+  "fable": "Claude Fable 5.2",
+  "gpt": "GPT-6.3 Astra",
+  "gemini": "Gemini 4 Carbon",
+  "kimi": "Kimi K3.1 Pro"
+ },
+ "tests": {
+  "fable-1": 4,
+  "fable-2": 2,
+  "fable-3": 1,
+  "gemini-1": 1,
+  "gemini-2": 2,
+  "gemini-3": 2,
+  "gpt-1": 7,
+  "gpt-2": 10,
+  "gpt-3": 10,
+  "kimi-1": 1,
+  "kimi-2": 5,
+  "kimi-3": 10,
+  "opus-1": 5,
+  "opus-2": 6,
+  "opus-3": 4
+ }
+}
